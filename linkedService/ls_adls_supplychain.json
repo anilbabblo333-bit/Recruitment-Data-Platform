@@ -1,0 +1,11 @@
+{
+	"name": "ls_adls_supplychain",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://adlsupplychain09.dfs.core.windows.net/"
+		}
+	}
+}

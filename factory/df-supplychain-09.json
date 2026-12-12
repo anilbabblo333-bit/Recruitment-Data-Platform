@@ -1,0 +1,16 @@
+{
+	"name": "df-supplychain-09",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "9de7f522-6234-4fd9-8217-a46a01368c8d",
+		"tenantId": "1914a7f9-edd7-4bd9-aba1-3401c8331d9d"
+	}
+}
